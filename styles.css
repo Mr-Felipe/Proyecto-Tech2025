@@ -1,0 +1,527 @@
+/* Establecer box-sizing para todos los elementos */
+* {
+    box-sizing: border-box;
+}
+
+
+html, body {
+    margin: 0; /* Eliminar márgenes del html y body */
+    padding: 0; /* Eliminar padding del html y body */
+    width: 100%; /* Asegurarse de que ocupen todo el ancho */
+    scroll-behavior: smooth; /* Activa el desplazamiento suave */
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* Aplicar la nueva fuente */
+    line-height: 1.6;
+    background-color: white; /* Fondo blanco para el cuerpo */
+
+}
+
+#menuE{
+    position: fixed; 
+    background-color: #FFA500;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+nav {
+    padding: 10px;
+}
+
+/* Botón del menú */
+.menu-button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px; /* Tamaño del icono del menú */
+    cursor: pointer;
+    display: none; /* Ocultar por defecto */
+}
+
+/* Menú */
+.menu {
+    list-style-type: none;
+    padding: 0;
+    margin: 0; /* Eliminar margen */
+}
+
+.menu li {
+    display: inline-block; /* Mostrar elementos del menú en línea */
+    margin-right: 20px;
+}
+
+.menu li a {
+    color: white; /* Texto blanco para el menú */
+    font-size: 14px;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease; /* Transición suave para el zoom y el color */
+}
+
+.menu li a:hover {
+    color: #07aef0; /* Color del enlace al pasar el ratón (hover) */
+    
+}
+
+/* Animación para el icono del botón de menú*/
+.icon {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    display :inline-block ;/* Permitir transformaciones en línea*/
+ }
+ 
+ .close {
+    opacity :0 ;/* Ocultar por defecto*/
+ }
+
+/* Hero Section */
+.hero {
+    height: 600px; /* Ajustar según sea necesario */
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white; /* Texto blanco en la sección hero */
+}
+
+.container {
+    max-width: 800px; /* Limitar el ancho del contenido */
+    display: inline-block;
+}
+
+
+.copy {
+   font-size: 1.3em; /* Tamaño del texto descriptivo */
+}
+
+/* Nueva sección para describir qué es la energía solar */
+.descripcion-energia {
+   background-color: #FFF8DC; /* Fondo amarillo claro (pale goldenrod) */
+   padding: 20px; /* Espaciado interno */
+   text-align: justify; /* Justificar texto */
+   margin-top: 20px; /* Margen superior para separación */
+   border-radius: 8px; /* Bordes redondeados */
+   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+}
+
+.descripcion-energia h2,
+.descripcion-energia h3 {
+   color: #FFA500; /* Color naranja para los títulos */
+}
+
+.descripcion-energia ul {
+   margin-left: 20px; /* Margen izquierdo para las listas */
+}
+
+.titulo-energia {
+    text-align: left; /* Alinear el título a la derecha */
+    margin-bottom: 10px; /* Espacio inferior */
+}
+
+.texto-energia {
+    text-align: justify; /* Alinear el texto a la izquierda */
+    margin-left: 20%; /* Indentación para separar del borde izquierdo */
+    margin-right: 20%; /* Indentación para separar del borde derecho */
+    
+}
+
+
+
+/* Sección Historia - Asegurar que ocupe toda la pantalla */
+.historia-energia {
+    display: flex; /* Usar flexbox para alinear imagen y texto horizontalmente */
+    height: 110vh; /* Altura completa de la ventana */
+
+    margin-top: 20px; /* Margen superior para separación con la sección anterior */
+
+   /* Asegurarse de que ocupe todo el ancho de la ventana del navegador */
+   width: calc(100% + 40px); 
+   position: relative;
+   left: -20px;
+}
+
+.historia-container{
+    position: relative;
+            height: 110vh; /* Altura completa de la ventana */
+            display: flex; /* Usar flexbox para alinear elementos */
+}
+
+/* Contenedor de imagen*/
+.image-container {
+    flex: 1; /* Ocupa un cuarto de la pantalla */
+    position: relative; /* Para el título */
+    overflow: hidden; /* Para ocultar el desbordamiento */
+    display: flex; /* Usar flexbox para centrar el título */
+    align-items: center; /* Centrar verticalmente */
+    justify-content: center; /* Centrar horizontalmente */
+}
+
+/* Imagen de fondo*/
+.background-image {
+    background-image: url('imagenes/Panel1.jpg'); /* Cambia esto por la URL de tu imagen */
+    background-size: cover;
+    background-position: center;
+    position: absolute; /* Posiciona la imagen en el fondo */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    filter: blur(2px); /* Efecto de desenfoque en la imagen de fondo */
+    z-index: 0; /* Asegura que la imagen esté detrás */
+}
+
+/* Título sobre la imagen*/
+.title {
+    position: relative; /* Para que el título esté por encima de la imagen */
+    z-index: 1; /* Asegura que el título esté por encima */
+    padding: 20px; /* Espaciado interno */
+    border-radius: 10px; /* Bordes redondeados */
+    color: rgb(255, 255, 255); /* Color del texto */
+    font-size: 2.8em;
+    text-align: center; /* Centrar el texto */
+    background: rgba(0, 0, 0, 0.082); /* Fondo semitransparente negro */
+    
+}
+
+.text-container {
+    flex: 3; /* Ocupa tres cuartos de la pantalla */
+    background: rgba(255, 140, 0, 0.8); /* Color naranja con opacidad */
+    display: flex;
+    flex-direction: column; /* Alinear texto en columna dentro del contenedor de texto */
+    justify-content: center; /* Centrar verticalmente el contenido dentro del contenedor de texto */
+    padding: 20px;
+    color: white;
+}
+
+.text-container p {
+    font-size: 1.3em;
+    margin-bottom: 15px; /* Espacio entre párrafos para mejor separación */
+}
+
+#miVideo {
+    display: block; /* Cambia a bloque para que los márgenes automáticos funcionen */
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%; /* Asegura que el video no exceda el ancho del contenedor */
+    height: auto; /* Mantiene la proporción del video */
+}
+
+.atribucion{
+    text-align: center;
+    margin-top: 10px; /* Espacio superior para separar del video */
+    font-style: italic; /* Estilo itálico para la atribución */
+    color: #555; /* Color gris para diferenciar */
+}
+
+#proyectos {
+    padding: 20px;
+}
+
+.proyectos-grid {
+    display: flex; /* Usar flexbox para organizar los elementos */
+    flex-wrap: wrap; /* Permitir que los elementos se ajusten en varias filas */
+    gap: 20px; /* Espacio entre los proyectos */
+}
+
+.proyecto {
+    background-color: #f9f9f9; /* Fondo claro para las cajas */
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+    padding: 15px; /* Espaciado interno */
+    flex: 1 1 calc(50% - 20px); /* Dos columnas con espacio entre ellas */
+    max-width: calc(50% - 20px); /* Asegura que no exceda el ancho */
+}
+
+.proyecto-imagen {
+    max-width: 100%; 
+    height: auto; 
+    border-radius: 8px; 
+    margin: 0 auto; /* Centrar la imagen horizontalmente */
+    display: block; /* Convertir a bloque para que el margen automático funcione */
+}
+
+.proyecto h3 {
+    margin-top: 10px; /* Espacio superior para el título */
+}
+
+.proyecto p {
+    margin: 5px 0; /* Espacio entre párrafos */
+}
+
+/* Estilo del contenedor de la calculadora */
+#calculadora {
+    backdrop-filter: blur(4px); /* Efecto de desenfoque */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo semi-transparente para mejor legibilidad */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    margin-bottom: 20px; /* Espaciado entre secciones */
+}
+
+/* Estilo del encabezado dentro de la calculadora */
+#calculadora h2 {
+    color: #333;
+    text-align: center;
+}
+
+/* Estilo del párrafo dentro de la calculadora */
+#calculadora p {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Estilo del formulario dentro de la calculadora */
+#calculadora fieldset {
+    border: none; /* Sin borde para el fieldset */
+    padding: 0; /* Sin padding */
+}
+
+/* Estilo de las etiquetas dentro de la calculadora */
+#calculadora label {
+    display: block;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Estilo de los inputs dentro de la calculadora */
+#calculadora input[type="number"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc; /* Borde suave para los inputs */
+}
+
+/* Estilo del botón dentro de la calculadora */
+#calculadora button {
+    background-color: #ffbf11; /* Color amarillo similar a los encabezados de la tabla */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#calculadora button:hover {
+    background-color: #e6a800; /* Color más oscuro al pasar el mouse */
+}
+
+/* Estilo del resultado dentro de la calculadora */
+#calculadora #resultado {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.fondo-imagen {
+    background-image: url('imagenes/Solar1.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 100px 20px; /* Espaciado alrededor del contenido */
+
+    /* Asegurarse de que ocupe todo el ancho de la ventana del navegador */
+   width: calc(100% + 40px); 
+   position: relative;
+   left: -20px;
+}
+
+.contenido {
+    backdrop-filter: blur(4px); /* Efecto de desenfoque */
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo semi-transparente para mejor legibilidad */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    margin-bottom: 20px; /* Espaciado entre secciones */
+}
+
+.tabla-scrollable {
+    max-height: 300px; /* Altura máxima del contenedor */
+    overflow-y: auto; /* Permitir desplazamiento vertical */
+    overflow-x: auto; /* Permitir desplazamiento horizontal */
+    -webkit-overflow-scrolling: touch; /* Suavizar el desplazamiento en dispositivos táctiles */
+    border-radius: 8px; /* Bordes redondeados */
+    border: 1px solid #ccc; /* Borde suave para el contenedor */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra suave para el contenedor */
+}
+
+/* Estilo para la tabla */
+table {
+    border-collapse: collapse;
+    width: 100%; /* Asegura que la tabla ocupe todo el ancho del contenedor */
+}
+
+th, td {
+    border: 1px solid #ddd; /* Borde más suave para las celdas */
+    padding: 12px; /* Espaciado interno más amplio */
+    text-align: left;
+}
+
+th {
+    background-color: #ffbf11; /* Color de fondo para encabezados */
+    color: white; /* Color del texto en encabezados */
+    position: sticky; /* Mantener encabezados en la parte superior al hacer scroll */
+    top: 0; /* Fijar encabezados en la parte superior */
+    z-index: 10; /* Asegurarse de que los encabezados estén por encima del contenido al desplazarse */
+}
+
+/* Efecto hover en las celdas */
+td {
+    transition: background-color 0.3s; /* Transición suave al pasar el mouse */
+}
+
+td:hover {
+    background-color: #f1f1f1; /* Color de fondo al pasar el mouse sobre las celdas */
+}
+
+/* Estilos personalizados para el scrollbar (solo funciona en navegadores WebKit como Chrome y Safari) */
+.tabla-scrollable::-webkit-scrollbar {
+    width: 12px; /* Ancho del scrollbar vertical */
+}
+
+.tabla-scrollable::-webkit-scrollbar-track {
+    background: #f1f1f1; /* Color de fondo del track del scrollbar */
+}
+
+.tabla-scrollable::-webkit-scrollbar-thumb {
+    background-color: #888; /* Color del "thumb" del scrollbar */
+    border-radius: 10px; /* Bordes redondeados para el "thumb" */
+}
+
+.tabla-scrollable::-webkit-scrollbar-thumb:hover {
+    background-color: #555; /* Color del "thumb" al pasar el mouse sobre él */
+}
+
+/* Estilos para el enlace que actúa como botón */
+.boton-enlace {
+    display: inline-block; /* Para que se comporte como un botón */
+    padding: 10px 15px; /* Espaciado interno */
+    background-color: #ffbf11; /* Color de fondo */
+    color: white; /* Color del texto */
+    text-decoration: none; /* Sin subrayado */
+    border-radius: 5px; /* Bordes redondeados */
+    margin-top: 10px; /* Espaciado superior */
+}
+
+.boton-enlace:hover {
+    background-color: #e6a800; /* Color más oscuro al pasar el mouse */
+
+}
+
+
+/* Media Queries para Responsividad*/
+@media (max-width :930px) {
+    .menu li a {
+        font-size: 12px;
+    }
+
+}
+/* Media Queries para Responsividad*/
+@media (max-width :825px) {
+    .menu-button {
+        display :block ;/* Mostrar botón en móviles*/
+        margin-bottom :10px ;/* Espaciado inferior del botón*/
+    }
+ 
+    .menu {
+        display :none ;/* Asegurarse de que esté oculto por defecto*/
+        flex-direction :column ;/* Cambiar a columna en móviles*/
+        background-color :#FFA500 ;/* Fondo naranja para el menú desplegable*/
+        padding :10px ;/* Espaciado interno del menú*/
+        position :absolute ;
+        top :50px ;
+        left :0;
+        right :0;
+        z-index :1000 ; 
+    }
+ 
+    .menu.show { 
+        display:flex ; 
+    }
+ 
+    .menu li {
+        display:block ; 
+        margin-bottom :10px ; 
+        text-align:center ; 
+    }
+
+
+   .title {
+       font-size :2em ; 
+   }
+
+   .historia-energia, .historia-container {
+        flex-direction: column; /* Cambiar a columna en móviles */
+        height:auto; /* Ajustar altura para móviles*/
+    }
+
+    .image-container,
+    .text-container {
+        width:100%; /* Asegurar que ocupen todo el ancho en móviles*/
+        height:auto; /* Ajustar altura para móviles*/
+    }
+
+    .title {
+        font-size :2em ; 
+    }
+
+    .text-container p {
+        font-size :1em ; 
+    }
+    .texto-energia {
+        text-align: justify; /* Alinear el texto a la izquierda */
+        margin-left: 0; /* Indentación para separar del borde izquierdo */
+        margin-right: 0; /* Indentación para separar del borde derecho */
+ 
+    }
+   .copy {
+       font-size :1em ; 
+       padding :0 10px ; 
+   }
+
+   .proyecto {
+    flex: 1 1 100%; /* Cada proyecto ocupa el ancho completo en pantallas pequeñas */
+    max-width: 100%; /* Asegura que no exceda el ancho completo */
+}
+}
+
+@media (max-width :480px) {
+
+   .hero {
+       background-size :cover ; 
+       background-position :center ;
+   }
+
+   .title {
+       font-size :1.5em ; 
+   }
+}
+
+main {
+   padding :20px ;
+}
+
+h1, h2 {
+   color :#FFA500 ;/* Naranja para los títulos principales*/
+}
+
+.proyecto {
+   border :1px solid #ddd;
+   margin-bottom :20px ;
+   padding :10px ;
+}
+
+.proyecto img {
+   max-width :100%;
+}
+
+.faq-item {
+   margin-bottom :15px ;
+}
+
+footer {
+   text-align :center ;
+   padding :10px 0;
+   background-color:#FFA500 ;/* Naranja para el pie de página*/
+}

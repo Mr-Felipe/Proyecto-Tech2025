@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+}
+
+
+html, body {
+    margin: 0; /* Eliminar márgenes del html y body */
+    padding: 0; /* Eliminar padding del html y body */
+    width: 100%; /* Asegurarse de que ocupen todo el ancho */
+    scroll-behavior: smooth; /* Activa el desplazamiento suave */
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* Aplicar la nueva fuente */
+    line-height: 1.6;
+    background-color: white; /* Fondo blanco para el cuerpo */
+
+}
+
+header {
+    position: relative;
+    background-color: #FFA500; /* Naranja para el encabezado */
+}
+
+/* Estilos para el enlace "Principal" */
+.link-principal {
+    display: inline-block;
+    margin-bottom: 20px; /* Espaciado inferior */
+    color: white; /* Color del texto */
+    text-decoration: none; /* Sin subrayado */
+    font-size: 26px;
+}
+
+.link-principal:hover {
+    color: #07aef0; /* Color del enlace al pasar el ratón (hover) */
+}
+
+/* Estilos para el hero section */
+.hero {
+    padding: 60px 20px; /* Espaciado interno */
+    color: white; /* Color del texto en el hero */
+}
+
+.container {
+    max-width: 1200px; /* Ancho máximo del contenedor */
+    margin: auto; /* Centrar el contenedor */
+    text-align: center; /* Centrar texto */
+}
+
+.tabla-scrollable {
+    max-height: 300px; /* Altura máxima del contenedor */
+    overflow-y: auto; /* Permitir desplazamiento vertical */
+    overflow-x: auto; /* Permitir desplazamiento horizontal */
+    -webkit-overflow-scrolling: touch; /* Suavizar el desplazamiento en dispositivos táctiles */
+    border-radius: 8px; /* Bordes redondeados */
+    border: 1px solid #ccc; /* Borde suave para el contenedor */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra suave para el contenedor */
+}
+
+/* Estilo para la tabla */
+table {
+    border-collapse: collapse;
+    width: 100%; /* Asegura que la tabla ocupe todo el ancho del contenedor */
+}
+
+th, td {
+    border: 1px solid #ddd; /* Borde más suave para las celdas */
+    padding: 12px; /* Espaciado interno más amplio */
+    text-align: left;
+}
+
+th {
+    background-color: #ffbf11; /* Color de fondo para encabezados */
+    color: white; /* Color del texto en encabezados */
+    position: sticky; /* Mantener encabezados en la parte superior al hacer scroll */
+    top: 0; /* Fijar encabezados en la parte superior */
+    z-index: 10; /* Asegurarse de que los encabezados estén por encima del contenido al desplazarse */
+}
+
+/* Efecto hover en las celdas */
+td {
+    transition: background-color 0.3s; /* Transición suave al pasar el mouse */
+}
+
+td:hover {
+    background-color: #f1f1f1; /* Color de fondo al pasar el mouse sobre las celdas */
+}
+
+/* Estilos personalizados para el scrollbar (solo funciona en navegadores WebKit como Chrome y Safari) */
+.tabla-scrollable::-webkit-scrollbar {
+    width: 12px; /* Ancho del scrollbar vertical */
+}
+
+.tabla-scrollable::-webkit-scrollbar-track {
+    background: #f1f1f1; /* Color de fondo del track del scrollbar */
+}
+
+.tabla-scrollable::-webkit-scrollbar-thumb {
+    background-color: #888; /* Color del "thumb" del scrollbar */
+    border-radius: 10px; /* Bordes redondeados para el "thumb" */
+}
+
+.tabla-scrollable::-webkit-scrollbar-thumb:hover {
+    background-color: #555; /* Color del "thumb" al pasar el mouse sobre él */
+}
+
+.graficas{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}

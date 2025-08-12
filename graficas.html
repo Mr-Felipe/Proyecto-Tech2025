@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gráficas y Estadísticas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles-graficos.css"> 
+</head>
+<body>
+
+    <header>
+
+        <!-- Hero Section -->
+        <section class="hero" style="background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0)), url('imagenes/Solar3.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+            <div class="container">
+                <!-- Enlace a la página principal -->
+                <a href="./index.html" class="link-principal">Principal</a> 
+                <h2 class="title">Gráficas y Estadísticas de Energía Solar</h2>
+                <p class="copy">Aquí podrás visualizar los datos más relevantes sobre el consumo y producción de energía solar en Colombia.</p>
+            </div>
+        </section>
+
+    </header>
+
+    <main>
+        <!-- Tabla de Datos -->
+        <div id="tabla" class="contenido">
+            <h2>Consumo de Energía en Colombia (2000-2021)</h2>
+            <p>Esta tabla muestra el consumo de diferentes fuentes de energía en Colombia desde el año 2000 hasta el 2021.</p>
+            <div class="tabla-scrollable">
+                <table class="tabla">
+                    <thead id="encabezados">
+                        <tr>
+                            <th>País</th>
+                            <th>Año</th>
+                            <th>Generación Biomasa - TWh</th>
+                            <th>Generación Solar - TWh</th>
+                            <th>Generación Eólica - TWh</th>
+                            <th>Generación Hidráulica - TWh</th>
+                            
+                            
+                        </tr>
+                        <td>generacion 2025</td>
+                        <td>25</td>
+                        <td>polo</td>
+                    </thead>
+                    <tbody id="tablaDatos">
+                        <!-- Los datos se llenarán aquí -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <h1>Grafica de Barras</h1>
+        <div class="graficas" style= "max-width:700px">
+        <canvas id="barChart"></canvas>
+        </div>
+        <!-- Gráfico de Tortas -->
+         <h1>Grafica de Pie</h1>
+         <div class="graficas" style= "max-width:700px">
+        <canvas id="pieChart"></canvas>
+        </div>
+        <!-- Gráfico de Líneas -->
+         <h1>Grafica de Lineas</h1>
+         <div class="graficas" style= "max-width:700px">
+        <canvas id="lineChart"></canvas>
+        </div >
+        <!-- Gráfico de Área -->
+        <h1>Grafica de Area</h1>
+         <div class="graficas" style= "max-width:700px">
+        <canvas id="areaChart"></canvas>
+        </div>
+    </div>
+    </main>
+
+    <script src="listas-graficas.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+</body>
+</html>
